@@ -1,4 +1,4 @@
-# Campustra
+# HireSphere
 # Placement-Management-System
 # Objective
 
